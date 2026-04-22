@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-primary: #6366f1;
+  --color-primary-light: #e0e7ff;
+  --color-bg: #f8fafc;
+  --color-sidebar-bg: #ffffff;
+  --color-text-main: #1e293b;
+  --color-text-muted: #64748b;
+  --color-border-subtle: #e2e8f0;
+  --color-accent-green: #10b981;
+}
+
+body {
+  @apply bg-bg text-text-main font-sans;
+}
+
+@layer components {
+  .bento-card {
+    @apply bg-white rounded-2xl border border-border-subtle p-5 shadow-sm transition-all hover:shadow-md;
+  }
+  
+  .status-pill {
+    @apply px-3 py-1 rounded-full text-[10px] font-bold uppercase;
+  }
+  
+  .status-pill-pending {
+    @apply bg-[#fef3c7] text-[#92400e];
+  }
+  
+  .status-pill-approved {
+    @apply bg-[#d1fae5] text-[#065f46];
+  }
+}
